@@ -1,0 +1,25 @@
+# Unnecessary raw / unused personal media (kept locally, excluded from repo)
+/RUID*.jpg
+/assets/RUID*.jpg
+/assets/background-video.mp4
+
+# Unused legacy / superseded derivatives in assets/web
+/assets/web/cinema-poster.jpg
+/assets/web/hero-moto*.webp
+/assets/web/hero-moto.jpg
+/assets/web/photo-*-thumb.jpg
+/assets/web/photo-[0-9][0-9].jpg
+
+# Build output & local dev artifacts
+/dist/
+/generated_images/
+/build.py
+
+# OS / editor / temp files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+__pycache__/
+node_modules/
